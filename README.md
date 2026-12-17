@@ -20,6 +20,7 @@ Career Plan is a static educational guide for Indian students planning their pat
 - [app.js](app.js) - hash routing, rendering, search and filters, detail panel, quiz logic, and theme switching
 - [data.js](data.js) - streams, courses, exams, careers, quiz, and FAQ data (exams may add optional `site`, `eligibility` and `level`; careers may add an optional `desc`)
 - [favicon.ico](favicon.ico) and [apple-touch-icon.png](apple-touch-icon.png) - site icons generated from the JNV Sitamarhi Alumni Association logo
+- [og-image.png](og-image.png) - 1200×630 social preview banner used by the Open Graph and Twitter meta tags
 
 ## Run locally
 
