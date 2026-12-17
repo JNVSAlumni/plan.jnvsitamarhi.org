@@ -12,7 +12,7 @@
   <meta name="apple-mobile-web-app-title" content="Career Plan" />
   <meta name="format-detection" content="telephone=no" />
   <meta name="theme-color" content="#0f6cbd" />
-  <meta name="color-scheme" content="light dark" />
+  <meta name="color-scheme" content="light" />
   <link rel="canonical" href="https://plan.jnvsitamarhi.org/" />
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -49,18 +49,10 @@
     }
   </script>
   <script>
-    /* Apply the saved or system theme before first paint to avoid a flash, and hold back the
+    /* The page always starts in the light theme (data-theme="light" on <html>). Hold back the
        JS-rendered content until app.js has drawn it (prevents layout shift). */
     (function () {
       var root = document.documentElement;
-      var theme = null;
-      try { theme = localStorage.getItem("careerplan-theme"); } catch (e) {}
-      if (theme !== "dark" && theme !== "light") {
-        theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-      }
-      root.setAttribute("data-theme", theme);
-      var meta = document.querySelector('meta[name="theme-color"]');
-      if (meta) meta.setAttribute("content", theme === "dark" ? "#115ea3" : "#0f6cbd");
       root.classList.add("is-booting");
       setTimeout(function () { root.classList.remove("is-booting"); }, 4000);
     })();

@@ -58,7 +58,6 @@ const onMediaChange = (mq, fn) => (mq.addEventListener ? mq.addEventListener("ch
 const mqDesktop = window.matchMedia("(min-width: 768px)");
 const mqCoarse = window.matchMedia("(pointer: coarse)");
 const mqReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-const mqDark = window.matchMedia("(prefers-color-scheme: dark)");
 
 function highlight(text, rawQuery) {
   const q = rawQuery.trim();
@@ -272,18 +271,10 @@ function installTones(hexes) {
 installTones([BRAND_HEX, NEUTRAL_HEX, ...STREAMS.map((s) => s.color), ...EXAM_CATEGORIES.map((c) => c.color), ...CAREER_GROUPS.map((g) => g.color)]);
 
 // ---------- Theme ----------
-const THEME_KEY = "careerplan-theme";
+// Every visit starts in the light theme; the toggle switches theme for the current visit only.
 const THEME_COLORS = { light: "#0f6cbd", dark: "#115ea3" };
 const themeToggle = $("#themeToggle");
 const themeMeta = $('meta[name="theme-color"]');
-function readStoredTheme() {
-  try {
-    const t = localStorage.getItem(THEME_KEY);
-    return t === "dark" || t === "light" ? t : null;
-  } catch (e) {
-    return null;
-  }
-}
 function applyTheme(theme) {
   document.documentElement.setAttribute("data-theme", theme);
   if (themeMeta) themeMeta.setAttribute("content", THEME_COLORS[theme]);
@@ -292,12 +283,9 @@ function applyTheme(theme) {
   themeToggle.title = label;
 }
 themeToggle.addEventListener("click", () => {
-  const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-  try { localStorage.setItem(THEME_KEY, next); } catch (e) { /* storage unavailable: theme still applies */ }
-  applyTheme(next);
+  applyTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark");
 });
-onMediaChange(mqDark, () => { if (!readStoredTheme()) applyTheme(mqDark.matches ? "dark" : "light"); });
-applyTheme(readStoredTheme() || (mqDark.matches ? "dark" : "light"));
+applyTheme("light");
 
 // ---------- Modal layer, live region & toast ----------
 const appEl = $("#app");
