@@ -1,22 +1,25 @@
-# myway
+# Career Plan
 
-myway is a static educational guide for Indian students planning their path after Class 10. It groups higher-secondary streams, diploma and vocational routes, entrance exams, careers, and a short aptitude quiz into one browser-based experience.
+Career Plan is a static educational guide for Indian students planning their path after Class 10. It groups higher-secondary streams, diploma and vocational routes, entrance exams, careers, and a short aptitude quiz into one browser-based experience, styled with the Microsoft Fluent 2 design system (light and dark themes).
 
 ## What’s inside
 
-- Streams: Science (PCM, PCB, PCMB), Commerce, Arts / Humanities, Diploma, ITI / Vocational, and Paramedical routes.
-- Explorer: searchable course cards with filters for stream, duration, and entrance requirement.
-- Entrance exams: a browsable list of major Indian entrance tests.
-- Careers: entry-level career snapshots with qualification and salary ranges.
-- Quiz: a simple 8-question stream suggestion quiz that runs entirely in the browser.
+- Streams (home): Science (PCM, PCB, PCMB), Commerce, Arts / Humanities, Diploma, ITI / Vocational, and Paramedical routes, with a quick overview of everything in the guide.
+- Courses: searchable course cards with filters for stream, duration, and entrance requirement, plus a live result count.
+- Entrance exams: searchable entrance exams plus some government-job recruitment tests, with category and level filters; each exam shows who can apply, a link to its official website, and the courses and streams that use it.
+- Careers: searchable careers with stream-group filters, qualification and entry-level salary ranges; each career shows the courses that lead to it.
+- Quiz: a short stream suggestion quiz that runs entirely in the browser.
 - FAQ and source notes for quick reference.
+- Global search across streams, courses, exams and careers (press `/` or `Ctrl+K` on desktop).
+- Every stream, course, exam and career opens in a shareable detail panel (for example `#course/btech` or `#exam/neet-ug`); the browser Back button closes it.
 
 ## Project files
 
-- [index.html](index.html) - page structure and content sections
-- [styles.css](styles.css) - visual design and responsive layout
-- [app.js](app.js) - rendering, filtering, quiz logic, and modal behavior
-- [data.js](data.js) - streams, courses, exams, careers, and FAQ data
+- [index.html](index.html) - page structure, navigation, views, detail panel and the inline icon sprite
+- [styles.css](styles.css) - Fluent 2 design tokens (light and dark), components and responsive layout
+- [app.js](app.js) - hash routing, rendering, search and filters, detail panel, quiz logic, and theme switching
+- [data.js](data.js) - streams, courses, exams, careers, quiz, and FAQ data (exams may add optional `site`, `eligibility` and `level`; careers may add an optional `desc`)
+- [favicon.ico](favicon.ico) and [apple-touch-icon.png](apple-touch-icon.png) - site icons generated from the JNV Sitamarhi Alumni Association logo
 
 ## Run locally
 

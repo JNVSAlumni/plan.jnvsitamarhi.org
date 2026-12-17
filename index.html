@@ -1,225 +1,439 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN" data-theme="light">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="myway — an interactive guide to higher-education streams, courses, entrance exams and careers for Indian students after Class 10." />
-  <meta name="theme-color" content="#6366f1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Career Plan — Your Career Path After 10th (India)</title>
+  <meta name="description" content="Career Plan — an interactive guide to higher-education streams, courses, entrance exams and careers for Indian students after Class 10." />
+  <meta name="keywords" content="career after 10th, streams after 10th, courses after 10th, entrance exams in India, JEE, NEET, CUET, CLAT, polytechnic, ITI, paramedical, career guidance, aptitude quiz, Bihar, JNV Sitamarhi" />
+  <meta name="author" content="Bipul Raman" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="application-name" content="Career Plan" />
+  <meta name="apple-mobile-web-app-title" content="Career Plan" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="theme-color" content="#0f6cbd" />
+  <meta name="color-scheme" content="light dark" />
   <link rel="canonical" href="https://plan.jnvsitamarhi.org/" />
-  <link rel="icon" href="https://cdn.jnvsitamarhi.org/static/images/favicon.ico" />
-  <meta property="og:site_name" content="myway" />
-  <meta property="og:title" content="myway — Your Career Path After 10th (India)" />
-  <meta property="og:description" content="An interactive guide to higher-education streams, courses, entrance exams and careers for Indian students after Class 10." />
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta property="og:site_name" content="Career Plan" />
+  <meta property="og:locale" content="en_IN" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://plan.jnvsitamarhi.org/" />
+  <meta property="og:title" content="Career Plan — Your Career Path After 10th (India)" />
+  <meta property="og:description" content="An interactive guide to higher-education streams, courses, entrance exams and careers for Indian students after Class 10." />
   <meta property="og:image" content="https://cdn.jnvsitamarhi.org/static/images/meta.png" />
-  <meta property="og:image:alt" content="myway social preview image" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1500" />
+  <meta property="og:image:height" content="787" />
+  <meta property="og:image:alt" content="JNV Sitamarhi Alumni Association emblem with the tagline: Connecting batches. Preserving memories. Building futures." />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="myway — Your Career Path After 10th (India)" />
+  <meta name="twitter:title" content="Career Plan — Your Career Path After 10th (India)" />
   <meta name="twitter:description" content="An interactive guide to higher-education streams, courses, entrance exams and careers for Indian students after Class 10." />
   <meta name="twitter:image" content="https://cdn.jnvsitamarhi.org/static/images/meta.png" />
-  <title>myway — Your Career Path After 10th (India)</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <meta name="twitter:image:alt" content="JNV Sitamarhi Alumni Association emblem with the tagline: Connecting batches. Preserving memories. Building futures." />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Career Plan",
+      "url": "https://plan.jnvsitamarhi.org/",
+      "description": "An interactive guide to higher-education streams, courses, entrance exams and careers for Indian students after Class 10.",
+      "inLanguage": "en-IN",
+      "publisher": {
+        "@type": "Organization",
+        "name": "JNV Sitamarhi Alumni Association",
+        "url": "https://www.jnvsitamarhi.org/",
+        "logo": "https://cdn.jnvsitamarhi.org/static/images/logo.webp"
+      }
+    }
+  </script>
+  <script>
+    /* Apply the saved or system theme before first paint to avoid a flash, and hold back the
+       JS-rendered content until app.js has drawn it (prevents layout shift). */
+    (function () {
+      var root = document.documentElement;
+      var theme = null;
+      try { theme = localStorage.getItem("careerplan-theme"); } catch (e) {}
+      if (theme !== "dark" && theme !== "light") {
+        theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      root.setAttribute("data-theme", theme);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", theme === "dark" ? "#115ea3" : "#0f6cbd");
+      root.classList.add("is-booting");
+      setTimeout(function () { root.classList.remove("is-booting"); }, 4000);
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- NAV -->
-  <header class="nav">
-    <div class="nav-inner">
-      <a href="#top" class="brand" aria-label="myway — home">
-        <span class="brand-mark">my</span>
-        <span class="brand-text">myway <small>India <svg class="in-flag" viewBox="0 0 90 60" aria-label="India" role="img"><rect width="90" height="20" fill="#FF9933"/><rect y="20" width="90" height="20" fill="#fff"/><rect y="40" width="90" height="20" fill="#138808"/><g transform="translate(45 30)" stroke="#000080" stroke-width="0.5" fill="none"><circle r="7.5" stroke-width="0.8"/><circle r="1.4" fill="#000080" stroke="none"/><g stroke-width="0.45"><line y2="-7.5"/><line y2="-7.5" transform="rotate(15)"/><line y2="-7.5" transform="rotate(30)"/><line y2="-7.5" transform="rotate(45)"/><line y2="-7.5" transform="rotate(60)"/><line y2="-7.5" transform="rotate(75)"/><line y2="-7.5" transform="rotate(90)"/><line y2="-7.5" transform="rotate(105)"/><line y2="-7.5" transform="rotate(120)"/><line y2="-7.5" transform="rotate(135)"/><line y2="-7.5" transform="rotate(150)"/><line y2="-7.5" transform="rotate(165)"/><line y2="-7.5" transform="rotate(180)"/><line y2="-7.5" transform="rotate(195)"/><line y2="-7.5" transform="rotate(210)"/><line y2="-7.5" transform="rotate(225)"/><line y2="-7.5" transform="rotate(240)"/><line y2="-7.5" transform="rotate(255)"/><line y2="-7.5" transform="rotate(270)"/><line y2="-7.5" transform="rotate(285)"/><line y2="-7.5" transform="rotate(300)"/><line y2="-7.5" transform="rotate(315)"/><line y2="-7.5" transform="rotate(330)"/><line y2="-7.5" transform="rotate(345)"/></g></g></svg></small></span>
+  <!-- Icon sprite: hand-authored Fluent-style Regular icons (24px grid, 1.5px strokes) plus Filled nav variants -->
+  <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <mask id="m-compass" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+        <rect width="24" height="24" fill="#fff"/>
+        <path d="M15.5 8.5 13.4 13.4 8.5 15.5 10.6 10.6Z" fill="#000" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/>
+      </mask>
+      <mask id="m-hat" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+        <rect width="24" height="24" fill="#fff"/>
+        <path d="M2.5 9.5 12 14l9.5-4.5" fill="none" stroke="#000" stroke-width="3.5" stroke-linejoin="round"/>
+      </mask>
+      <mask id="m-clipboard" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+        <rect width="24" height="24" fill="#fff"/>
+        <path d="m9 13.75 2 2 4-4.5" fill="none" stroke="#000" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="7.25" y="1.5" width="9.5" height="6" rx="2" fill="#000"/>
+      </mask>
+      <mask id="m-question" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+        <rect width="24" height="24" fill="#fff"/>
+        <path d="M9.75 9.5a2.25 2.25 0 1 1 3.2 2.04c-.6.28-.95.86-.95 1.52v.44" fill="none" stroke="#000" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="12" cy="16.75" r="1.1" fill="#000"/>
+      </mask>
+    </defs>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5 13.4 13.4 8.5 15.5 10.6 10.6Z"/></symbol>
+    <symbol id="i-compass-f" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.75" fill="currentColor" stroke="none" mask="url(#m-compass)"/></symbol>
+    <symbol id="i-hat" viewBox="0 0 24 24"><path d="M2.5 9.5 12 5l9.5 4.5L12 14Z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/><path d="M21.5 9.5V15"/></symbol>
+    <symbol id="i-hat-f" viewBox="0 0 24 24"><path d="M2.5 9.5 12 5l9.5 4.5L12 14Z" fill="currentColor"/><path d="M5.25 10.5 12 13.9l6.75-3.4V16c0 1.66-3.02 3.25-6.75 3.25S5.25 17.66 5.25 16Z" fill="currentColor" stroke="none" mask="url(#m-hat)"/><path d="M21.5 9.5V15"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><path d="M8.5 4.5h-1A2.5 2.5 0 0 0 5 7v12a2.5 2.5 0 0 0 2.5 2.5h9A2.5 2.5 0 0 0 19 19V7a2.5 2.5 0 0 0-2.5-2.5h-1"/><rect x="8.5" y="2.75" width="7" height="3.5" rx="1.25"/><path d="m9 13.75 2 2 4-4.5"/></symbol>
+    <symbol id="i-clipboard-f" viewBox="0 0 24 24"><rect x="4.25" y="3.75" width="15.5" height="18.5" rx="3" fill="currentColor" stroke="none" mask="url(#m-clipboard)"/><rect x="8.5" y="2.75" width="7" height="3.5" rx="1.25" fill="currentColor"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7"/></symbol>
+    <symbol id="i-briefcase-f" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2.5" fill="currentColor"/><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M12 2.75a6.25 6.25 0 0 0-3.75 11.25c.62.47 1 1.17 1 1.95v.8h5.5v-.8c0-.78.38-1.48 1-1.95A6.25 6.25 0 0 0 12 2.75Z"/><path d="M9.5 19.5h5M10.5 21.75h3"/></symbol>
+    <symbol id="i-bulb-f" viewBox="0 0 24 24"><path d="M12 2.75a6.25 6.25 0 0 0-3.75 11.25c.62.47 1 1.17 1 1.95v.8h5.5v-.8c0-.78.38-1.48 1-1.95A6.25 6.25 0 0 0 12 2.75Z" fill="currentColor"/><path d="M9.5 19.5h5M10.5 21.75h3"/></symbol>
+    <symbol id="i-question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.75 9.5a2.25 2.25 0 1 1 3.2 2.04c-.6.28-.95.86-.95 1.52v.44"/><circle cx="12" cy="16.75" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-question-f" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.75" fill="currentColor" stroke="none" mask="url(#m-question)"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.25 15.25 5.25 5.25"/></symbol>
+    <symbol id="i-dismiss" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6.5 9.25 5.5 5.5 5.5-5.5"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9.25 6.5 5.5 5.5-5.5 5.5"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M11 5.5 4.5 12l6.5 6.5M5 12h14.5"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="m13 5.5 6.5 6.5-6.5 6.5M19 12H4.5"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="17.5" cy="5.75" r="2.5"/><circle cx="17.5" cy="18.25" r="2.5"/><circle cx="6.5" cy="12" r="2.5"/><path d="m8.7 10.8 6.6-3.85M8.7 13.2l6.6 3.85"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13.5a3.5 3.5 0 0 0 5.2.4l2.8-2.8a3.6 3.6 0 0 0-5.1-5.1l-1.1 1.1"/><path d="M14 10.5a3.5 3.5 0 0 0-5.2-.4L6 12.9a3.6 3.6 0 0 0 5.1 5.1l1.1-1.1"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.75v1.5M12 19.75v1.5M2.75 12h1.5M19.75 12h1.5M5.46 5.46l1.06 1.06M17.48 17.48l1.06 1.06M5.46 18.54l1.06-1.06M17.48 6.52l1.06-1.06"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v3.5M16 3v3.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.75"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.25 12.25 2.5 2.5 5-5.25"/></symbol>
+    <symbol id="i-checkmark" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-warning" viewBox="0 0 24 24"><path d="M10.27 4.45a2 2 0 0 1 3.46 0l7.02 12.55a2 2 0 0 1-1.74 3H4.99a2 2 0 0 1-1.74-3Z"/><path d="M12 9.5v4"/><circle cx="12" cy="16.6" r=".9" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><circle cx="12" cy="7.9" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-money" viewBox="0 0 24 24"><rect x="2.75" y="6" width="18.5" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6.25 9.25h.01M17.75 14.75h.01"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3.75 12.06V5.25a1.5 1.5 0 0 1 1.5-1.5h6.81a1.5 1.5 0 0 1 1.06.44l7.15 7.15a1.5 1.5 0 0 1 0 2.12l-6.81 6.81a1.5 1.5 0 0 1-2.12 0l-7.15-7.15a1.5 1.5 0 0 1-.44-1.06Z"/><circle cx="8.25" cy="8.25" r="1.25"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path d="M3 9.25 12 4.5l9 4.75Z"/><path d="M6 12v5.5M10 12v5.5M14 12v5.5M18 12v5.5M3.5 20.25h17"/></symbol>
+    <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.75"/><path d="M5 20.25c0-3.73 3.13-6.25 7-6.25s7 2.52 7 6.25"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.75C10.5 5.5 8.5 4.75 6 4.75H3.75v13.5H6c2.5 0 4.5.75 6 2m0-13.5c1.5-1.25 3.5-2 6-2h2.25v13.5H18c-2.5 0-4.5.75-6 2m0-13.5v13.5"/></symbol>
+    <symbol id="i-restart" viewBox="0 0 24 24"><path d="M4.75 12a7.25 7.25 0 1 0 2.12-5.13L4.75 9"/><path d="M4.75 4.5V9h4.5"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3.5c.45 4.15 2.35 6.05 6.5 6.5-4.15.45-6.05 2.35-6.5 6.5-.45-4.15-2.35-6.05-6.5-6.5 4.15-.45 6.05-2.35 6.5-6.5Z"/><path d="M18.5 16v4M16.5 18h4"/></symbol>
+    <symbol id="i-open" viewBox="0 0 24 24"><path d="M13.5 4.5h6v6M19.5 4.5 11 13M17.5 14v4a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h4"/></symbol>
+  </svg>
+
+  <div class="app" id="app">
+    <a class="skip-link" href="#main" data-skip>Skip to content</a>
+
+    <!-- HEADER (acrylic) -->
+    <header class="app-header">
+      <a href="#streams" class="brand" aria-label="Career Plan India, home">
+        <img class="brand-logo" src="apple-touch-icon.png" alt="" width="32" height="32" decoding="async" />
+        <span class="brand-name">Career Plan</span>
+        <span class="brand-region"><span class="brand-region-text">India</span> <svg class="in-flag" viewBox="0 0 90 60" aria-label="India" role="img"><rect width="90" height="20" fill="#FF9933"/><rect y="20" width="90" height="20" fill="#fff"/><rect y="40" width="90" height="20" fill="#138808"/><g transform="translate(45 30)" stroke="#000080" stroke-width="0.5" fill="none"><circle r="7.5" stroke-width="0.8"/><circle r="1.4" fill="#000080" stroke="none"/><g stroke-width="0.45"><line y2="-7.5"/><line y2="-7.5" transform="rotate(15)"/><line y2="-7.5" transform="rotate(30)"/><line y2="-7.5" transform="rotate(45)"/><line y2="-7.5" transform="rotate(60)"/><line y2="-7.5" transform="rotate(75)"/><line y2="-7.5" transform="rotate(90)"/><line y2="-7.5" transform="rotate(105)"/><line y2="-7.5" transform="rotate(120)"/><line y2="-7.5" transform="rotate(135)"/><line y2="-7.5" transform="rotate(150)"/><line y2="-7.5" transform="rotate(165)"/><line y2="-7.5" transform="rotate(180)"/><line y2="-7.5" transform="rotate(195)"/><line y2="-7.5" transform="rotate(210)"/><line y2="-7.5" transform="rotate(225)"/><line y2="-7.5" transform="rotate(240)"/><line y2="-7.5" transform="rotate(255)"/><line y2="-7.5" transform="rotate(270)"/><line y2="-7.5" transform="rotate(285)"/><line y2="-7.5" transform="rotate(300)"/><line y2="-7.5" transform="rotate(315)"/><line y2="-7.5" transform="rotate(330)"/><line y2="-7.5" transform="rotate(345)"/></g></g></svg></span>
       </a>
-      <nav class="nav-links" id="navLinks">
-        <a href="#streams" data-target="streams" data-primary>Streams</a>
-        <a href="#explorer" data-target="explorer" data-primary>Courses</a>
-        <a href="#exams" data-target="exams" data-primary>Exams</a>
-        <a href="#careers" data-target="careers" data-primary>Careers</a>
-        <span class="nav-sep" aria-hidden="true"></span>
-        <a href="#quiz" data-target="quiz" class="nav-util">Quiz</a>
-        <a href="#faq" data-target="faq" class="nav-util">FAQ</a>
-        <span class="nav-indicator" aria-hidden="true"></span>
-      </nav>
-      <button class="nav-toggle" aria-label="Menu" id="navToggle">☰</button>
-    </div>
-  </header>
 
-  <!-- HERO -->
-  <section id="top" class="hero">
-    <div class="hero-bg" aria-hidden="true"></div>
-    <div class="hero-content">
-      <span class="eyebrow">For Indian Students · Class X passed</span>
-      <h1>Plan your career <span class="grad">after Class 10</span>.</h1>
-      <p class="lede">
-        Explore every major higher-education stream, diploma, vocational track,
-        entrance exam and career open to you after Class 10 — verified data,
-        zero fluff.
-      </p>
-      <div class="hero-cta">
-        <a href="#streams" class="btn btn-primary">Explore Streams</a>
-        <a href="#quiz" class="btn btn-ghost">Take the Aptitude Quiz</a>
-      </div>
-      <div class="hero-stats">
-        <div><strong id="statStreams">8</strong><span>Major Streams</span></div>
-        <div><strong id="statCareers">60+</strong><span>Careers Mapped</span></div>
-        <div><strong id="statExams">25+</strong><span>Entrance Exams</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- STREAMS -->
-  <section id="streams" class="section">
-    <div class="container">
-      <header class="section-head">
-        <span class="eyebrow">Streams</span>
-        <h2>Pick a path after Class 10</h2>
-        <p>Three traditional Class 11–12 streams, plus diplomas, ITI, paramedical, design, defence and more. Click any card to dive deep.</p>
-      </header>
-      <div class="stream-grid" id="streamGrid"></div>
-    </div>
-  </section>
-
-  <!-- EXPLORER -->
-  <section id="explorer" class="section section-alt">
-    <div class="container">
-      <header class="section-head">
-        <span class="eyebrow">Explorer</span>
-        <h2>Find your course in seconds</h2>
-        <p>Search by name, filter by stream, duration or entrance — every result links to a full detail page.</p>
-      </header>
-
-      <div class="explorer-toolbar">
-        <div class="search-wrap">
-          <input id="searchInput" type="search" placeholder="Search a course, career or exam (e.g. NEET, CA, Animation, Polytechnic)…" />
-        </div>
-        <div class="filters">
-          <label>Stream
-            <select id="filterStream">
-              <option value="">All</option>
-            </select>
-          </label>
-          <label>Duration
-            <select id="filterDuration">
-              <option value="">Any</option>
-              <option value="short">≤ 2 years</option>
-              <option value="mid">3–4 years</option>
-              <option value="long">5+ years</option>
-            </select>
-          </label>
-          <label>Entrance Required
-            <select id="filterEntrance">
-              <option value="">Any</option>
-              <option value="yes">Yes</option>
-              <option value="no">No</option>
-            </select>
-          </label>
-          <button id="resetFilters" class="btn btn-ghost btn-sm">Reset</button>
+      <div class="header-search" id="searchSlot">
+        <div class="search" id="search" role="search">
+          <button type="button" class="btn btn-subtle btn-icon search-back" id="searchBack" aria-label="Close search">
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+          </button>
+          <div class="field field-search">
+            <svg class="icon field-icon" aria-hidden="true"><use href="#i-search"/></svg>
+            <input id="searchInput" class="field-input" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="searchListbox" aria-label="Search streams, courses, exams and careers" aria-keyshortcuts="/ Control+K" placeholder="Search courses, exams, careers" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" />
+            <kbd class="field-kbd" aria-hidden="true">/</kbd>
+            <button type="button" class="field-clear" id="searchClear" aria-label="Clear search" hidden>
+              <svg class="icon" aria-hidden="true"><use href="#i-dismiss"/></svg>
+            </button>
+          </div>
+          <div class="search-popover" id="searchPopover" hidden>
+            <div class="search-listbox" id="searchListbox" role="listbox" aria-label="Search results"></div>
+            <div class="search-message" id="searchMessage"></div>
+          </div>
+          <p class="sr-only" id="searchStatus" role="status"></p>
         </div>
       </div>
 
-      <div id="courseGrid" class="course-grid"></div>
-      <p id="noResults" class="no-results" hidden>No courses match your filters.</p>
-    </div>
-  </section>
+      <div class="header-actions">
+        <button type="button" class="btn btn-subtle btn-icon only-phone" id="searchOpen" aria-label="Search" aria-haspopup="dialog">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        </button>
+        <a class="btn btn-subtle btn-icon only-phone" href="#faq" aria-label="Frequently asked questions" title="FAQ">
+          <svg class="icon" aria-hidden="true"><use href="#i-question"/></svg>
+        </a>
+        <button type="button" class="btn btn-subtle btn-icon" id="themeToggle" aria-label="Switch to dark theme" title="Switch to dark theme">
+          <svg class="icon theme-icon-to-dark" aria-hidden="true"><use href="#i-moon"/></svg>
+          <svg class="icon theme-icon-to-light" aria-hidden="true"><use href="#i-sun"/></svg>
+        </button>
+      </div>
+    </header>
 
-  <!-- ENTRANCE EXAMS -->
-  <section id="exams" class="section">
-    <div class="container">
-      <header class="section-head">
-        <span class="eyebrow">Entrance Exams</span>
-        <h2>The 25 exams that unlock India</h2>
-        <p>From JEE and NEET to CLAT, CUET, NDA and design tests — know what each one opens.</p>
-      </header>
-      <div class="exam-toolbar">
-        <div class="search-wrap">
-          <input id="examSearch" type="search" placeholder="Search an exam (e.g. NEET, CLAT, NDA, NIFT, ICAI)…" />
+    <!-- NAVIGATION: bottom tab bar on phones, left app rail from 768px -->
+    <nav class="app-nav" aria-label="Main">
+      <ul class="nav-list">
+        <li><a class="nav-item" href="#streams" data-nav="streams"><span class="nav-icon" aria-hidden="true"><svg class="icon i-regular"><use href="#i-compass"/></svg><svg class="icon i-filled"><use href="#i-compass-f"/></svg></span><span class="nav-label">Streams</span></a></li>
+        <li><a class="nav-item" href="#courses" data-nav="courses"><span class="nav-icon" aria-hidden="true"><svg class="icon i-regular"><use href="#i-hat"/></svg><svg class="icon i-filled"><use href="#i-hat-f"/></svg></span><span class="nav-label">Courses</span></a></li>
+        <li><a class="nav-item" href="#exams" data-nav="exams"><span class="nav-icon" aria-hidden="true"><svg class="icon i-regular"><use href="#i-clipboard"/></svg><svg class="icon i-filled"><use href="#i-clipboard-f"/></svg></span><span class="nav-label">Exams</span></a></li>
+        <li><a class="nav-item" href="#careers" data-nav="careers"><span class="nav-icon" aria-hidden="true"><svg class="icon i-regular"><use href="#i-briefcase"/></svg><svg class="icon i-filled"><use href="#i-briefcase-f"/></svg></span><span class="nav-label">Careers</span></a></li>
+        <li><a class="nav-item" href="#quiz" data-nav="quiz"><span class="nav-icon" aria-hidden="true"><svg class="icon i-regular"><use href="#i-bulb"/></svg><svg class="icon i-filled"><use href="#i-bulb-f"/></svg></span><span class="nav-label">Quiz</span></a></li>
+        <li class="nav-faq"><a class="nav-item" href="#faq" data-nav="faq"><span class="nav-icon" aria-hidden="true"><svg class="icon i-regular"><use href="#i-question"/></svg><svg class="icon i-filled"><use href="#i-question-f"/></svg></span><span class="nav-label">FAQ</span></a></li>
+      </ul>
+    </nav>
+
+    <div class="app-body">
+      <main id="main" class="app-main">
+
+        <!-- STREAMS (home) -->
+        <section class="view" data-view="streams" aria-labelledby="h-streams">
+          <div class="container">
+            <div class="hero">
+              <div class="hero-main">
+                <p class="hero-badge">For Indian students · Career track after 10th</p>
+                <h1 class="hero-title" id="h-streams" tabindex="-1">Plan your career after Class 10</h1>
+                <p class="hero-lede">Explore the main streams, diplomas, vocational tracks, entrance exams and careers open to you after Class 10.</p>
+                <div class="hero-actions">
+                  <a class="btn btn-primary" href="#quiz">Take the 2-minute quiz</a>
+                  <a class="btn" href="#courses">Browse courses</a>
+                </div>
+              </div>
+              <ul class="stats" id="heroStats" aria-label="What this guide covers"></ul>
+            </div>
+
+            <section class="section" id="streamSection" aria-labelledby="h-stream-list">
+              <div class="section-head">
+                <h2 class="section-title" id="h-stream-list" tabindex="-1">Choose a stream</h2>
+                <p class="section-desc">The three Class 11–12 streams (Science as PCM, PCB or PCMB; Commerce; Arts), plus polytechnic diploma, ITI and paramedical routes. Open a stream to see its subjects, exams, pros and courses.</p>
+              </div>
+              <div class="card-grid stream-grid" id="streamGrid"></div>
+            </section>
+          </div>
+        </section>
+
+        <!-- COURSES (old #explorer) -->
+        <section class="view" data-view="courses" aria-labelledby="h-courses" hidden>
+          <div class="container">
+            <div class="view-head">
+              <h1 class="view-title" id="h-courses" tabindex="-1">Courses</h1>
+              <p class="view-desc">Find your course in seconds. Search by name, or filter by stream, duration or entrance. Every result opens a full detail page.</p>
+            </div>
+            <div class="toolbar toolbar-courses" role="group" aria-label="Search and filter courses">
+              <div class="field field-search toolbar-search">
+                <svg class="icon field-icon" aria-hidden="true"><use href="#i-search"/></svg>
+                <input class="field-input" id="courseQuery" type="search" placeholder="Search course, exam, career or college" aria-label="Search courses" autocomplete="off" spellcheck="false" enterkeyhint="search" />
+                <button type="button" class="field-clear" data-clear-for="courseQuery" aria-label="Clear search" hidden><svg class="icon" aria-hidden="true"><use href="#i-dismiss"/></svg></button>
+              </div>
+              <div class="dropdown dropdown-wide">
+                <label class="sr-only" for="courseStream">Stream</label>
+                <select id="courseStream"><option value="">All streams</option></select>
+                <svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+              </div>
+              <div class="dropdown">
+                <label class="sr-only" for="courseDuration">Duration</label>
+                <select id="courseDuration">
+                  <option value="">Any duration</option>
+                  <option value="short">Up to 2 years</option>
+                  <option value="mid">3–4 years</option>
+                  <option value="long">5+ years</option>
+                </select>
+                <svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+              </div>
+              <div class="dropdown">
+                <label class="sr-only" for="courseEntrance">Entrance exam</label>
+                <select id="courseEntrance">
+                  <option value="">Any admission</option>
+                  <option value="yes">Entrance exam required</option>
+                  <option value="no">Direct admission</option>
+                </select>
+                <svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+              </div>
+            </div>
+            <div class="results-bar">
+              <p class="results-count" id="courseCount"></p>
+              <button type="button" class="btn btn-subtle btn-sm" id="courseReset" hidden><svg class="icon" aria-hidden="true"><use href="#i-dismiss"/></svg>Clear filters</button>
+            </div>
+            <div class="card-grid course-grid" id="courseGrid"></div>
+            <div class="empty-slot" id="courseEmpty"></div>
+          </div>
+        </section>
+
+        <!-- ENTRANCE EXAMS -->
+        <section class="view" data-view="exams" aria-labelledby="h-exams" hidden>
+          <div class="container">
+            <div class="view-head">
+              <h1 class="view-title" id="h-exams" tabindex="-1">Entrance exams</h1>
+              <p class="view-desc">From JEE and NEET to CLAT, CUET, NDA and design tests: know what each one opens.</p>
+            </div>
+            <div class="filterbar" role="group" aria-label="Search and filter exams">
+              <div class="filter-controls">
+                <div class="field field-search toolbar-search">
+                  <svg class="icon field-icon" aria-hidden="true"><use href="#i-search"/></svg>
+                  <input class="field-input" id="examQuery" type="search" placeholder="Search exams (e.g. NEET, CLAT, NDA)" aria-label="Search exams" autocomplete="off" spellcheck="false" enterkeyhint="search" />
+                  <button type="button" class="field-clear" data-clear-for="examQuery" aria-label="Clear search" hidden><svg class="icon" aria-hidden="true"><use href="#i-dismiss"/></svg></button>
+                </div>
+                <div class="dropdown" id="examLevelWrap" hidden>
+                  <label class="sr-only" for="examLevel">Level</label>
+                  <select id="examLevel"><option value="">All levels</option></select>
+                  <svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+                </div>
+                <div class="dropdown" id="examCatWrap" hidden>
+                  <label class="sr-only" for="examCatSelect">Exam category</label>
+                  <select id="examCatSelect"></select>
+                  <svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+                </div>
+              </div>
+              <div class="chip-row" id="examChipRow"><div class="chip-group" id="examChips" role="group" aria-label="Exam category"></div></div>
+            </div>
+            <div class="results-bar">
+              <p class="results-count" id="examCount"></p>
+              <button type="button" class="btn btn-subtle btn-sm" id="examReset" hidden><svg class="icon" aria-hidden="true"><use href="#i-dismiss"/></svg>Clear filters</button>
+            </div>
+            <div class="card-grid exam-grid" id="examGrid"></div>
+            <div class="empty-slot" id="examEmpty"></div>
+          </div>
+        </section>
+
+        <!-- CAREERS -->
+        <section class="view" data-view="careers" aria-labelledby="h-careers" hidden>
+          <div class="container">
+            <div class="view-head">
+              <h1 class="view-title" id="h-careers" tabindex="-1">Careers</h1>
+              <p class="view-desc">Where each path leads: what the job involves, the qualification it needs and a typical entry-level salary in India (₹&nbsp;LPA = lakh rupees per year).</p>
+            </div>
+            <div class="filterbar" role="group" aria-label="Search and filter careers">
+              <div class="filter-controls">
+                <div class="field field-search toolbar-search">
+                  <svg class="icon field-icon" aria-hidden="true"><use href="#i-search"/></svg>
+                  <input class="field-input" id="careerQuery" type="search" placeholder="Search careers (e.g. pilot, designer, CA)" aria-label="Search careers" autocomplete="off" spellcheck="false" enterkeyhint="search" />
+                  <button type="button" class="field-clear" data-clear-for="careerQuery" aria-label="Clear search" hidden><svg class="icon" aria-hidden="true"><use href="#i-dismiss"/></svg></button>
+                </div>
+                <div class="dropdown" id="careerGroupWrap" hidden>
+                  <label class="sr-only" for="careerGroupSelect">Stream</label>
+                  <select id="careerGroupSelect"></select>
+                  <svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+                </div>
+              </div>
+              <div class="chip-row" id="careerChipRow"><div class="chip-group" id="careerChips" role="group" aria-label="Stream"></div></div>
+            </div>
+            <div class="results-bar">
+              <p class="results-count" id="careerCount"></p>
+              <button type="button" class="btn btn-subtle btn-sm" id="careerReset" hidden><svg class="icon" aria-hidden="true"><use href="#i-dismiss"/></svg>Clear filters</button>
+            </div>
+            <div class="card-grid career-grid" id="careerGrid"></div>
+            <div class="empty-slot" id="careerEmpty"></div>
+          </div>
+        </section>
+
+        <!-- QUIZ -->
+        <section class="view" data-view="quiz" aria-labelledby="h-quiz" hidden>
+          <div class="container quiz-shell">
+            <div class="view-head view-head-center">
+              <h1 class="view-title" id="h-quiz" tabindex="-1">Find your stream</h1>
+              <p class="view-desc">Honest answers give honest results. Nothing leaves your browser.</p>
+            </div>
+            <div class="card quiz-card" id="quizCard"></div>
+          </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="view" data-view="faq" aria-labelledby="h-faq" hidden>
+          <div class="container faq-shell">
+            <div class="view-head view-head-row">
+              <div>
+                <h1 class="view-title" id="h-faq" tabindex="-1">Frequently asked questions</h1>
+                <p class="view-desc">Quick answers about switching streams, entrance exams, fees, scholarships and more.</p>
+              </div>
+              <button type="button" class="btn btn-subtle" id="faqToggleAll">Expand all</button>
+            </div>
+            <div class="accordion" id="faqList"></div>
+          </div>
+        </section>
+      </main>
+
+      <!-- FOOTER -->
+      <footer class="app-footer">
+        <div class="container footer-grid">
+          <section class="footer-about" aria-labelledby="f-about">
+            <h2 class="sr-only" id="f-about">About Career Plan</h2>
+            <a href="#streams" class="brand brand-footer" aria-label="Career Plan India, home">
+              <img class="brand-logo" src="apple-touch-icon.png" alt="" width="32" height="32" decoding="async" />
+              <span class="brand-name">Career Plan</span>
+              <span class="brand-region">India</span>
+            </a>
+            <p>An open educational guide for Indian students. Information compiled from official sources: MoE, UGC, AICTE, NCVET, NTA, CBSE, NIOS, UPSC, NMC, NCTE, BCI, ICAI, ICSI, NIFT, NID and recognised college admission portals. Last updated: December 17, 2026. Data compiled using AI; AI may introduce errors.</p>
+          </section>
+          <nav class="footer-col" aria-labelledby="f-explore">
+            <h2 id="f-explore">Explore</h2>
+            <ul>
+              <li><a href="#streams">Streams</a></li>
+              <li><a href="#courses">Courses</a></li>
+              <li><a href="#exams">Entrance exams</a></li>
+              <li><a href="#careers">Careers</a></li>
+              <li><a href="#quiz">Aptitude quiz</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </nav>
+          <section class="footer-col" aria-labelledby="f-links">
+            <h2 id="f-links">Quick links</h2>
+            <ul>
+              <li><a href="https://www.education.gov.in" target="_blank" rel="noopener">Ministry of Education<span class="sr-only"> (opens in a new tab)</span></a></li>
+              <li><a href="https://nta.gov.in/" target="_blank" rel="noopener">National Testing Agency (NTA)<span class="sr-only"> (opens in a new tab)</span></a></li>
+              <li><a href="https://www.ugc.gov.in" target="_blank" rel="noopener">UGC<span class="sr-only"> (opens in a new tab)</span></a></li>
+              <li><a href="https://www.aicte.gov.in/" target="_blank" rel="noopener">AICTE<span class="sr-only"> (opens in a new tab)</span></a></li>
+              <li><a href="https://ncvet.gov.in" target="_blank" rel="noopener">NCVET (Vocational)<span class="sr-only"> (opens in a new tab)</span></a></li>
+              <li><a href="https://scholarships.gov.in/" target="_blank" rel="noopener">National Scholarship Portal<span class="sr-only"> (opens in a new tab)</span></a></li>
+              <li><a href="https://ncs.gov.in/" target="_blank" rel="noopener">National Career Service<span class="sr-only"> (opens in a new tab)</span></a></li>
+              <li><a href="https://www.skillindiadigital.gov.in/" target="_blank" rel="noopener">Skill India Digital Hub<span class="sr-only"> (opens in a new tab)</span></a></li>
+            </ul>
+          </section>
+          <section class="footer-col footer-disclaimer" aria-labelledby="f-disclaimer">
+            <h2 id="f-disclaimer">Disclaimer</h2>
+            <p>Eligibility, fees, exam dates and salaries change every year. Always verify on the official body's website before applying. Data compiled using AI; AI may introduce errors.</p>
+          </section>
         </div>
-        <div class="exam-chips" id="examChips"></div>
-      </div>
-      <div class="exam-grid" id="examGrid"></div>
-      <p id="examNoResults" class="no-results" hidden>No exams match your search.</p>
-    </div>
-  </section>
-
-  <!-- CAREERS -->
-  <section id="careers" class="section section-alt">
-    <div class="container">
-      <header class="section-head">
-        <span class="eyebrow">Careers</span>
-        <h2>Where every path leads</h2>
-        <p>40+ verified careers with required qualification and entry-level salary range in India (₹ LPA = lakhs per annum).</p>
-      </header>
-      <div class="career-galaxy" id="careerGalaxy"></div>
-    </div>
-  </section>
-
-  <!-- QUIZ -->
-  <section id="quiz" class="section">
-    <div class="container quiz-container">
-      <header class="section-head">
-        <span class="eyebrow">Aptitude</span>
-        <h2>Find your stream in 8 questions</h2>
-        <p>Honest answers give honest results. Nothing leaves your browser.</p>
-      </header>
-      <div id="quizCard" class="quiz-card"></div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="faq" class="section section-alt">
-    <div class="container">
-      <header class="section-head">
-        <span class="eyebrow">FAQ</span>
-        <h2>Frequently asked questions</h2>
-      </header>
-      <div class="faq-list" id="faqList"></div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div>
-        <div class="brand">
-          <span class="brand-mark">my</span>
-          <span class="brand-text">myway <small>India</small></span>
+        <div class="container footer-bottom">
+          <p>© 2026 Career Plan. Built for Indian students, free forever.</p>
+          <p>Made with <span role="img" aria-label="love">❤️</span> in <svg class="in-flag" viewBox="0 0 90 60" aria-label="India" role="img"><rect width="90" height="20" fill="#FF9933"/><rect y="20" width="90" height="20" fill="#fff"/><rect y="40" width="90" height="20" fill="#138808"/><g transform="translate(45 30)" stroke="#000080" stroke-width="0.5" fill="none"><circle r="7.5" stroke-width="0.8"/><circle r="1.4" fill="#000080" stroke="none"/><g stroke-width="0.45"><line y2="-7.5"/><line y2="-7.5" transform="rotate(15)"/><line y2="-7.5" transform="rotate(30)"/><line y2="-7.5" transform="rotate(45)"/><line y2="-7.5" transform="rotate(60)"/><line y2="-7.5" transform="rotate(75)"/><line y2="-7.5" transform="rotate(90)"/><line y2="-7.5" transform="rotate(105)"/><line y2="-7.5" transform="rotate(120)"/><line y2="-7.5" transform="rotate(135)"/><line y2="-7.5" transform="rotate(150)"/><line y2="-7.5" transform="rotate(165)"/><line y2="-7.5" transform="rotate(180)"/><line y2="-7.5" transform="rotate(195)"/><line y2="-7.5" transform="rotate(210)"/><line y2="-7.5" transform="rotate(225)"/><line y2="-7.5" transform="rotate(240)"/><line y2="-7.5" transform="rotate(255)"/><line y2="-7.5" transform="rotate(270)"/><line y2="-7.5" transform="rotate(285)"/><line y2="-7.5" transform="rotate(300)"/><line y2="-7.5" transform="rotate(315)"/><line y2="-7.5" transform="rotate(330)"/><line y2="-7.5" transform="rotate(345)"/></g></g></svg> by <a class="link-inline" href="https://bipul.in" target="_blank" rel="noopener">Bipul Raman<span class="sr-only"> (opens in a new tab)</span></a></p>
         </div>
-        <p class="muted">An open educational guide for Indian students. Information compiled from official sources: CBSE, NTA, AICTE, UGC, MoE, NCVET, NMC, BCI, ICAI, ICSI, NIFT, NID, NDA, and recognised college admission portals. Last updated: May 20, 2026. Data compiled using AI; AI may introduce errors.</p>
-      </div>
-      <div>
-        <h4>Quick Links</h4>
-        <ul>
-          <li><a href="https://www.education.gov.in" target="_blank" rel="noopener">Ministry of Education</a></li>
-          <li><a href="https://www.nta.ac.in" target="_blank" rel="noopener">National Testing Agency (NTA)</a></li>
-          <li><a href="https://www.ugc.gov.in" target="_blank" rel="noopener">UGC</a></li>
-          <li><a href="https://www.aicte-india.org" target="_blank" rel="noopener">AICTE</a></li>
-          <li><a href="https://ncvet.gov.in" target="_blank" rel="noopener">NCVET (Vocational)</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Disclaimer</h4>
-        <p class="muted">Eligibility, fees, exam dates and salaries change every year. Always verify on the official body's website before applying. Data compiled using AI; AI may introduce errors.</p>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div>© 2026 myway — Built for Indian students, free forever.</div>
-      <div>Made with <span aria-label="love">❤️</span> in <svg class="in-flag" viewBox="0 0 90 60" aria-label="India" role="img"><rect width="90" height="20" fill="#FF9933"/><rect y="20" width="90" height="20" fill="#fff"/><rect y="40" width="90" height="20" fill="#138808"/><g transform="translate(45 30)" stroke="#000080" stroke-width="0.5" fill="none"><circle r="7.5" stroke-width="0.8"/><circle r="1.4" fill="#000080" stroke="none"/><g stroke-width="0.45"><line y2="-7.5"/><line y2="-7.5" transform="rotate(15)"/><line y2="-7.5" transform="rotate(30)"/><line y2="-7.5" transform="rotate(45)"/><line y2="-7.5" transform="rotate(60)"/><line y2="-7.5" transform="rotate(75)"/><line y2="-7.5" transform="rotate(90)"/><line y2="-7.5" transform="rotate(105)"/><line y2="-7.5" transform="rotate(120)"/><line y2="-7.5" transform="rotate(135)"/><line y2="-7.5" transform="rotate(150)"/><line y2="-7.5" transform="rotate(165)"/><line y2="-7.5" transform="rotate(180)"/><line y2="-7.5" transform="rotate(195)"/><line y2="-7.5" transform="rotate(210)"/><line y2="-7.5" transform="rotate(225)"/><line y2="-7.5" transform="rotate(240)"/><line y2="-7.5" transform="rotate(255)"/><line y2="-7.5" transform="rotate(270)"/><line y2="-7.5" transform="rotate(285)"/><line y2="-7.5" transform="rotate(300)"/><line y2="-7.5" transform="rotate(315)"/><line y2="-7.5" transform="rotate(330)"/><line y2="-7.5" transform="rotate(345)"/></g></g></svg> by <a href="https://bipul.in" target="_blank" rel="noopener">Bipul Raman</a></div>
-    </div>
-  </footer>
-
-  <!-- MODAL -->
-  <div class="modal" id="modal" hidden>
-    <div class="modal-backdrop" data-close></div>
-    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <div class="modal-header">
-        <h2 id="modalTitle"></h2>
-        <button class="modal-close" data-close aria-label="Close">×</button>
-      </div>
-      <div id="modalBody" class="modal-body"></div>
+      </footer>
     </div>
   </div>
+
+  <!-- DETAIL DRAWER (end-side overlay drawer; full-screen sheet on phones) -->
+  <div class="drawer" id="drawer" hidden>
+    <div class="drawer-backdrop" data-drawer-close></div>
+    <section class="drawer-surface" id="drawerSurface" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+      <header class="drawer-header">
+        <button type="button" class="btn btn-subtle btn-icon" id="drawerBack" aria-label="Back" title="Back" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg>
+        </button>
+        <div class="drawer-heading">
+          <p class="drawer-kicker" id="drawerKicker"></p>
+          <h2 class="drawer-title" id="drawerTitle" tabindex="-1"></h2>
+        </div>
+        <div class="drawer-actions">
+          <button type="button" class="btn btn-subtle btn-icon" id="drawerShare" aria-label="Copy link" title="Copy link">
+            <svg class="icon" aria-hidden="true"><use href="#i-link"/></svg>
+          </button>
+          <button type="button" class="btn btn-subtle btn-icon" data-drawer-close aria-label="Close" title="Close">
+            <svg class="icon" aria-hidden="true"><use href="#i-dismiss"/></svg>
+          </button>
+        </div>
+      </header>
+      <div class="drawer-body" id="drawerBody"></div>
+    </section>
+  </div>
+
+  <!-- SEARCH SHEET (phones): hosts the header search while open -->
+  <div class="search-sheet" id="searchSheet" role="dialog" aria-modal="true" aria-label="Search" hidden></div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <p class="sr-only" id="liveRegion" aria-live="polite"></p>
 
   <script src="data.js"></script>
   <script src="app.js"></script>
